@@ -1,0 +1,105 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Dataset Files (large files)
+final_dataset/
+dataset/
+dataset_small/
+test_dataset/
+test_*/
+*_dataset/
+tesseract_training/
+tesseract_data/*
+
+# Generated Images
+*.png
+*.tif
+*.tiff
+*.jpg
+*.jpeg
+
+# Tesseract Training Files
+*.tr
+*.lstmf
+*.box
+*.traineddata
+*.unicharset
+*.shapetable
+*.normproto
+*.inttemp
+*.pffmtable
+
+# Debug and Test Files
+debug_images/
+demo_bbox/
+bbox_verification/
+visual_samples/
+simple_*.png
+final_*.png
+bbox_*.png
+
+# Logs
+*.log
+output.txt
+
+# Temporary Files
+*.tmp
+*.temp
+.cache/
+
+# Model Files
+model/
+model_output/
+trained_model/
+lstmf/
+
+# Keep important files
+!ThangLuang.ttf
+!README.md
+!requirements.txt
+!*.py
+!*.sh
+!*.md
